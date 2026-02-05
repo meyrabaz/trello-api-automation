@@ -1,0 +1,23 @@
+# Trello API Automation
+
+This project is a simple API automation project developed using Java and Rest-Assured.
+
+## Scenario
+- Create a board
+- Get the board list
+- Create two cards
+- Update one card randomly
+- Delete the cards
+- Delete the board
+
+## Technologies
+- Java
+- Maven
+- Rest-Assured
+- TestNG
+
+## Run
+Add your Trello API key and token to `config.properties` and run `TrelloTest`.
+
+## Note
+API credentials are ignored via `.gitignore`.
